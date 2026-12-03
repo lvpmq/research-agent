@@ -1,0 +1,5 @@
+Solar panels convert sunlight into electricity using photovoltaic cells, usually made of silicon.
+Typical residential panels have an efficiency of 18 to 23 percent.
+Perovskite-silicon tandem cells are an emerging technology with lab efficiencies above 30 percent.
+Solar costs have dropped by roughly 90 percent over the last decade, making it one of the cheapest sources of new electricity.
+The main drawbacks are intermittency (no power at night) and the need for energy storage.
